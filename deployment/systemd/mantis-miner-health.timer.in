@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Subnet123 MANTIS Miner heartbeat health check every minute
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=60s
+AccuracySec=10s
+Unit=mantis-miner-health.service
+
+[Install]
+WantedBy=timers.target

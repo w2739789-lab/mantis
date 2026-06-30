@@ -1,0 +1,27 @@
+[Unit]
+Description=Subnet123 MANTIS Miner
+After=network-online.target mantis-data-worker.service
+Requires=mantis-data-worker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=@APP_DIR@
+EnvironmentFile=@APP_DIR@/.env
+Environment=MANTIS_LOG_CONSOLE=false
+ExecStart=@APP_DIR@/.venv/bin/python -m sn123_mantis_miner.main --loop --live --data-models
+Restart=always
+RestartSec=10
+User=@SERVICE_USER@
+Group=@SERVICE_USER@
+Nice=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=false
+ReadWritePaths=@APP_DIR@/artifacts @APP_DIR@/logs
+StandardOutput=journal
+StandardError=journal
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+logs/
+artifacts/*.json
+artifacts/*.jsonl
+artifacts/*.sqlite3
+artifacts/datalog.db
+artifacts/mantis_validator/
+!artifacts/.gitkeep

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sn123-mantis-miner"
+version = "1.1.0"
+description = "Stage 11 production deployment rehearsal for Subnet123 MANTIS"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+live = [
+  "requests",
+  "cryptography",
+  "boto3",
+  "python-dotenv",
+]
+linux = [
+  "timelock",
+]
+dev = [
+  "pytest>=8",
+]
+eval = [
+  "numpy",
+  "scikit-learn",
+  "torch",
+  "tqdm",
+  "timelock",
+]
+
+
+[tool.setuptools]
+py-modules = ["config"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

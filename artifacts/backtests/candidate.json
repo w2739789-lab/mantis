@@ -1,0 +1,274 @@
+{
+  "aggregate_score": 0.5129662831551433,
+  "cache_path": "/private/var/folders/nn/xw03g92n5px2g59hd_zj3thc0000gn/T/pytest-of-cloud/pytest-30/test_model_registry_registers_0/candidate.sqlite3",
+  "challenge_results": [
+    {
+      "fallback_used": false,
+      "loss_func": "binary",
+      "main_score": 1.0,
+      "metric": {
+        "accuracy": 1.0,
+        "auc": null,
+        "log_loss": null,
+        "mean_pnl": null,
+        "mean_score": 0.5550556931075724,
+        "samples": 8,
+        "score_std": 0.040615312000724754,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 8,
+      "ticker": "ETH",
+      "weight": 1.0,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "hitfirst",
+      "main_score": 1.0,
+      "metric": {
+        "accuracy": 1.0,
+        "auc": null,
+        "log_loss": 0.26120519698190214,
+        "mean_pnl": null,
+        "mean_score": null,
+        "samples": 8,
+        "score_std": null,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 8,
+      "ticker": "ETHHITFIRST",
+      "weight": 1.25,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "lbfgs",
+      "main_score": 0.0,
+      "metric": {
+        "accuracy": 0.0,
+        "auc": null,
+        "log_loss": 2.237694613248465,
+        "mean_pnl": null,
+        "mean_score": null,
+        "samples": 8,
+        "score_std": null,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 8,
+      "ticker": "ETHLBFGS",
+      "weight": 3.5,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "lbfgs",
+      "main_score": 0.0,
+      "metric": {
+        "accuracy": 0.0,
+        "auc": null,
+        "log_loss": 2.3167581595029314,
+        "mean_pnl": null,
+        "mean_score": null,
+        "samples": 8,
+        "score_std": null,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 8,
+      "ticker": "BTCLBFGS",
+      "weight": 2.875,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "binary",
+      "main_score": 1.0,
+      "metric": {
+        "accuracy": 1.0,
+        "auc": null,
+        "log_loss": null,
+        "mean_pnl": null,
+        "mean_score": 0.5153028400466642,
+        "samples": 8,
+        "score_std": 0.11090243214476439,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 8,
+      "ticker": "CADUSD",
+      "weight": 0.5,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "binary",
+      "main_score": 1.0,
+      "metric": {
+        "accuracy": 1.0,
+        "auc": null,
+        "log_loss": null,
+        "mean_pnl": null,
+        "mean_score": 0.5391281091697003,
+        "samples": 8,
+        "score_std": 0.02852643941451891,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 8,
+      "ticker": "NZDUSD",
+      "weight": 0.5,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "binary",
+      "main_score": 1.0,
+      "metric": {
+        "accuracy": 1.0,
+        "auc": null,
+        "log_loss": null,
+        "mean_pnl": null,
+        "mean_score": 0.5192908895244402,
+        "samples": 8,
+        "score_std": 0.10479153830398737,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 8,
+      "ticker": "CHFUSD",
+      "weight": 1.0,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "binary",
+      "main_score": 1.0,
+      "metric": {
+        "accuracy": 1.0,
+        "auc": null,
+        "log_loss": null,
+        "mean_pnl": null,
+        "mean_score": 0.5057135969457235,
+        "samples": 8,
+        "score_std": 0.015082191119737366,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 8,
+      "ticker": "XAGUSD",
+      "weight": 1.0,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "range_breakout_multi",
+      "main_score": 0.9734848484848485,
+      "metric": {
+        "accuracy": 0.9734848484848485,
+        "auc": null,
+        "log_loss": 0.2188510565163502,
+        "mean_pnl": null,
+        "mean_score": 0.8087961355946467,
+        "samples": 264,
+        "score_std": 0.0807812837533748,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 264,
+      "ticker": "MULTIBREAKOUT",
+      "weight": 5.0,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "xsec_rank",
+      "main_score": 0.5096507352941176,
+      "metric": {
+        "accuracy": 0.49242424242424243,
+        "auc": 0.5096507352941176,
+        "log_loss": null,
+        "mean_pnl": null,
+        "mean_score": -1.471886585677291e-18,
+        "samples": 264,
+        "score_std": 0.48799760928376135,
+        "sharpe": null,
+        "spearman": 0.13338406697805957
+      },
+      "samples": 264,
+      "ticker": "MULTIXSEC",
+      "weight": 3.0,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "funding_xsec",
+      "main_score": 0.46625,
+      "metric": {
+        "accuracy": 0.5375,
+        "auc": 0.46625,
+        "log_loss": null,
+        "mean_pnl": null,
+        "mean_score": -2.0729945537922844e-17,
+        "samples": 160,
+        "score_std": 0.534139741226858,
+        "sharpe": null,
+        "spearman": null
+      },
+      "samples": 160,
+      "ticker": "FUNDINGXSEC",
+      "weight": 4.0,
+      "windows_with_samples": 0
+    },
+    {
+      "fallback_used": false,
+      "loss_func": "trade_mix",
+      "main_score": 0.1789512404880857,
+      "metric": {
+        "accuracy": null,
+        "auc": null,
+        "log_loss": null,
+        "mean_pnl": 0.30785305957979775,
+        "mean_score": 0.49909512171391485,
+        "samples": 32,
+        "score_std": 0.06767867675219937,
+        "sharpe": 1.62667906478666,
+        "spearman": 0.1789512404880857
+      },
+      "samples": 32,
+      "ticker": "TRADEMIX",
+      "weight": 4.169117647058823,
+      "windows_with_samples": 0
+    }
+  ],
+  "config": {
+    "amplitude": 0.12,
+    "anchor_symbol": "BTC",
+    "funding_lookback": 16,
+    "horizon_bars": 480,
+    "interval_ms": 60000,
+    "market_lookback": 96,
+    "max_samples": 8,
+    "model_mode": "data",
+    "stride_bars": 20,
+    "warmup_bars": 120
+  },
+  "created_at_ms": 1782781762778,
+  "evaluation_times_ms": [
+    1700015660000,
+    1700016860000,
+    1700018060000,
+    1700019260000,
+    1700020460000,
+    1700021660000,
+    1700022860000,
+    1700024060000
+  ],
+  "model_name": "stage6_data_baseline",
+  "model_version": "candidate",
+  "payload_valid_rate": 1.0,
+  "validation_errors": [],
+  "windows": []
+}

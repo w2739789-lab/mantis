@@ -1,0 +1,17 @@
+[Unit]
+Description=Subnet123 MANTIS Alpha Gate Preview
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/sn123_mantis_miner
+EnvironmentFile=/opt/sn123_mantis_miner/.env
+ExecStart=/opt/sn123_mantis_miner/.venv/bin/python scripts/preview_alpha_deployment_plan.py --load-env
+User=ubuntu
+Group=ubuntu
+NoNewPrivileges=true
+PrivateTmp=true
+ReadWritePaths=/opt/sn123_mantis_miner/artifacts /opt/sn123_mantis_miner/logs
+StandardOutput=journal
+StandardError=journal
