@@ -9,6 +9,7 @@ Production miner for **Subnet 123 (MANTIS)**. Builds causal model embeddings fro
 | Guide | Description |
 |-------|-------------|
 | **[Deployment & Operations](docs/DEPLOYMENT_AND_OPERATIONS.md)** | **Start here** — install, configure, deploy, operate, evaluate |
+| **[GitHub guide](docs/GITHUB.md)** | Clone, push, CI, and VPS deploy from GitHub |
 | [Ubuntu 22.04 VPS runbook](deployment/runbooks/UBUNTU_22_04_VPS.md) | Condensed VPS quick start |
 | [Deployment overview](deployment/README.md) | Architecture and systemd summary |
 
@@ -17,7 +18,7 @@ Production miner for **Subnet 123 (MANTIS)**. Builds causal model embeddings fro
 ```bash
 sudo apt-get update
 sudo apt-get install -y git python3.10 python3.10-venv python3-pip curl rsync
-git clone <your-repo-url> sn123_miner && cd sn123_miner
+git clone https://github.com/w2739789-lab/mantis.git sn123_miner && cd sn123_miner
 chmod +x scripts/setup_linux.sh scripts/install_systemd.sh
 ./scripts/setup_linux.sh
 ```

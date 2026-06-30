@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip wheel
+          pip install -e '.[live,dev]'
+
+      - name: Byte-compile sources
+        run: python -m compileall -q src scripts
+
+      - name: Run tests
+        run: pytest -q
+
+  linux-timelock-smoke:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install Linux production extras
+        run: |
+          python -m pip install --upgrade pip wheel
+          pip install -e '.[live,linux]'
+
+      - name: Verify native timelock backend
+        run: |
+          python -c "
+          from sn123_mantis_miner.payload.encrypt_backend import encryption_backend_name, native_generate_v2_available
+          assert native_generate_v2_available(), 'timelock not available on linux amd64'
+          print('encryption_backend:', encryption_backend_name())
+          "

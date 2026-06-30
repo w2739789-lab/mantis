@@ -11,12 +11,12 @@ live dependencies, or a payload that cannot be fetched publicly.
 sudo apt-get update
 sudo apt-get install -y python3.10 python3.10-venv git
 cd /opt
-sudo git clone <your-private-repo-or-uploaded-project> sn123_mantis_miner
+sudo git clone https://github.com/w2739789-lab/mantis.git sn123_mantis_miner
 sudo chown -R "$USER":"$USER" /opt/sn123_mantis_miner
 cd /opt/sn123_mantis_miner
 python3.10 -m venv .venv
 source .venv/bin/activate
-pip install -e '.[live,dev]'
+pip install -e '.[live,linux,dev]'
 ```
 
 Do not place your coldkey on this VPS. The miner server only needs the registered

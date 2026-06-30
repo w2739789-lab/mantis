@@ -87,7 +87,7 @@ On a fresh Ubuntu 22.04 VPS:
 sudo apt-get update
 sudo apt-get install -y git python3.10 python3.10-venv python3-pip curl rsync ca-certificates
 
-git clone <your-repo-url> sn123_miner
+git clone https://github.com/w2739789-lab/mantis.git sn123_miner
 cd sn123_miner
 chmod +x scripts/setup_linux.sh scripts/install_systemd.sh
 ./scripts/setup_linux.sh
